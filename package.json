@@ -23,7 +23,7 @@
 		"typescript": "^5"
 	},
 	"dependencies": {
-		"hono": "^4.12.4",
+		"hono": "^5.0.0",
 		"hono-rate-limiter": "^0.5.3",
 		"puppeteer": "^24.37.5",
 		"zod": "^4.3.6"
